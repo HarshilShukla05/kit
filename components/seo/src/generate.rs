@@ -150,7 +150,7 @@ pub fn llms_txt(cfg: &SiteConfig) -> String {
     for s in &l.sections {
         let _ = writeln!(out, "## {}\n", s.title);
         for k in &s.links {
-            let note = k.note.as_deref().map(|n| format!(": {n}")).unwrap_or_default();
+            let note = k.note.as_deref().map_or_default(|n| format!(": {n}"));
             let _ = writeln!(out, "- [{}]({}){note}", k.title, cfg.abs(&k.url));
         }
         out.push('\n');

@@ -220,7 +220,7 @@ pub fn run(cfg: &SiteConfig, fetch: &dyn Fetch, opts: &Options) -> Report {
         let p = Some(path.as_str());
         let res = get(page_url);
         if res.status != 200 {
-            let err = res.error.map(|e| format!(" ({e})")).unwrap_or_default();
+            let err = res.error.map_or_default(|e| format!(" ({e})"));
             c.add("page.status", Level::Fail, format!("Returned {}{err}", res.status), p);
             continue;
         }
@@ -322,7 +322,7 @@ pub fn run(cfg: &SiteConfig, fetch: &dyn Fetch, opts: &Options) -> Report {
 
         for l in page.links(page_url) {
             if l.host_str() == Some(host) {
-                let q = l.query().map(|q| format!("?{q}")).unwrap_or_default();
+                let q = l.query().map_or_default(|q| format!("?{q}"));
                 internal.insert(format!("{}{q}", l.path()));
             }
         }
@@ -436,7 +436,7 @@ pub fn to_markdown(r: &Report) -> String {
     );
     for lvl in [Level::Fail, Level::Warn, Level::Info] {
         for chk in r.checks.iter().filter(|x| x.level == lvl) {
-            let page = chk.page.as_deref().map(|p| format!(" {p}")).unwrap_or_default();
+            let page = chk.page.as_deref().map_or_default(|p| format!(" {p}"));
             let _ = writeln!(out, "- **{}** `{}`{page}: {}", lvl.label(), chk.id, chk.msg);
         }
     }
