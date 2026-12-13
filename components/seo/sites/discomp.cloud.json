@@ -1,0 +1,58 @@
+{
+  "url": "https://discomp.cloud/",
+  "entity": {
+    "type": "Organization",
+    "name": "Discomp",
+    "description": "Discomp runs builds, tests and coding-agent workloads in disposable Linux microVMs on Mac and Linux machines you own.",
+    "logo": "/icon-512.png",
+    "image": "/social.png",
+    "email": "info@discomp.cloud",
+    "founder": {
+      "name": "Harshil Shukla",
+      "url": "https://harshil.discomp.cloud/",
+      "jobTitle": "Founder",
+      "sameAs": [
+        "https://github.com/HarshilShukla05",
+        "https://www.linkedin.com/in/harshil-shukla-775a44229/"
+      ]
+    },
+    "sameAs": [],
+    "knowsAbout": [
+      "microVMs",
+      "remote build execution",
+      "coding agents",
+      "desktop grid computing"
+    ]
+  },
+  "software": {
+    "name": "Discomp",
+    "description": "Run finite development workloads in disposable Linux microVMs on Mac and Linux machines you own. Submit from the CLI or a coding agent through MCP.",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": [
+      "macOS on Apple silicon",
+      "Linux on x86-64"
+    ]
+  },
+  "source": {
+    "repo": "HarshilShukla05/discomp-web",
+    "host": "Cloudflare Worker discomp-web-production (custom domain discomp.cloud)",
+    "deploy": "PR to main -> squash-merge -> staging.discomp.cloud -> Approve production workflow"
+  },
+  "expect": {
+    "jsonLdTypesOnHome": [
+      "Organization",
+      "WebSite",
+      "SoftwareApplication",
+      "FAQPage"
+    ],
+    "llmsTxt": true,
+    "noindexPaths": [
+      "/verify",
+      "/remove",
+      "/owner/",
+      "/machines/",
+      "/api/"
+    ]
+  },
+  "maxPages": 40
+}

@@ -1,0 +1,26 @@
+{
+  "url": "https://harshil.discomp.cloud/",
+  "entity": {
+    "type": "Person",
+    "name": "Harshil Shukla",
+    "description": "Backend engineer who builds distributed systems, developer tools and side projects in Go, Node.js and Rust.",
+    "jobTitle": "Software Engineer",
+    "sameAs": [
+      "https://github.com/HarshilShukla05",
+      "https://www.linkedin.com/in/harshil-shukla-775a44229/"
+    ],
+    "knowsAbout": ["Go", "Node.js", "Rust", "distributed systems", "Kubernetes", "GCP"]
+  },
+  "source": {
+    "repo": "HarshilShukla05/portfolio",
+    "host": "Cloudflare Worker harshil-portfolio",
+    "deploy": "see repo README"
+  },
+  "expect": { "jsonLdTypesOnHome": ["Person", "WebSite"], "llmsTxt": true },
+  "maxPages": 20,
+  "targetQueries": [
+    { "q": "harshil shukla", "intent": "brand", "page": "/" },
+    { "q": "harshil shukla engineer", "intent": "brand", "page": "/" },
+    { "q": "harshil shukla github", "intent": "brand", "page": "/" }
+  ]
+}

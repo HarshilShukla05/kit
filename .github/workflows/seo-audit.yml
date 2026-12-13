@@ -1,0 +1,55 @@
+# Daily search and AI-answer check for every site in components/seo/sites/.
+# No LLM and no paid service: it runs on GitHub's free minutes.
+# When something gets worse than the last saved report, it opens (or updates) one issue.
+name: seo-audit
+
+on:
+  schedule:
+    - cron: '30 2 * * *' # 08:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: seo-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: components/seo
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup update stable && rustup default stable
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo build --release --bin kit-seo
+      - name: Audit
+        id: audit
+        run: |
+          set +e
+          ../../target/release/kit-seo audit --save --compare > audit.md
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+          cat audit.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Save reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports
+          git diff --cached --quiet || git commit -m "seo: daily audit reports"
+          git push
+      - name: Open or update the issue
+        if: steps.audit.outputs.code == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Search audit: something got worse"
+          num=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --body-file reports/REGRESSIONS.md
+          else
+            gh issue create --title "$title" --body-file reports/REGRESSIONS.md
+          fi
