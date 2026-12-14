@@ -1,0 +1,129 @@
+{
+  "site": "https://discomp.cloud/",
+  "at": "2026-12-14T17:56:12Z",
+  "score": 76,
+  "counts": {
+    "pass": 6,
+    "info": 3,
+    "warn": 12,
+    "fail": 0
+  },
+  "pages": 19,
+  "checks": [
+    {
+      "id": "robots.exists",
+      "level": "pass",
+      "msg": "robots.txt found"
+    },
+    {
+      "id": "robots.sitemap",
+      "level": "pass",
+      "msg": "Sitemap: https://discomp.cloud/sitemap.xml"
+    },
+    {
+      "id": "robots.search-crawlers",
+      "level": "pass",
+      "msg": "All search and AI-answer crawlers may read the site"
+    },
+    {
+      "id": "robots.training-crawlers",
+      "level": "info",
+      "msg": "Training crawlers allowed"
+    },
+    {
+      "id": "robots.content-signal",
+      "level": "info",
+      "msg": "No Content-Signal line (search / ai-input / ai-train preferences unstated)"
+    },
+    {
+      "id": "sitemap.exists",
+      "level": "pass",
+      "msg": "Sitemap lists 19 URLs"
+    },
+    {
+      "id": "sitemap.lastmod",
+      "level": "info",
+      "msg": "No lastmod dates"
+    },
+    {
+      "id": "llms.exists",
+      "level": "pass",
+      "msg": "llms.txt found"
+    },
+    {
+      "id": "home.jsonld-types",
+      "level": "warn",
+      "msg": "Home is missing JSON-LD: Organization, FAQPage"
+    },
+    {
+      "id": "home.entity-sameas",
+      "level": "warn",
+      "msg": "No Organization with sameAs links; AI tools cannot tie the name to its profiles"
+    },
+    {
+      "id": "page.jsonld",
+      "level": "warn",
+      "msg": "No structured data (JSON-LD)",
+      "page": "/privacy/"
+    },
+    {
+      "id": "page.jsonld",
+      "level": "warn",
+      "msg": "No structured data (JSON-LD)",
+      "page": "/join/"
+    },
+    {
+      "id": "page.jsonld",
+      "level": "warn",
+      "msg": "No structured data (JSON-LD)",
+      "page": "/use-cases/coding-agent-workloads/"
+    },
+    {
+      "id": "page.jsonld",
+      "level": "warn",
+      "msg": "No structured data (JSON-LD)",
+      "page": "/shared-compute/"
+    },
+    {
+      "id": "page.jsonld",
+      "level": "warn",
+      "msg": "No structured data (JSON-LD)",
+      "page": "/blog/"
+    },
+    {
+      "id": "page.title",
+      "level": "warn",
+      "msg": "Title is 68 chars (keep under ~60): \"Run Android builds and emulator tests on your own hardware | Discomp\"",
+      "page": "/blog/android-builds-and-emulator-tests-on-your-own-hardware/"
+    },
+    {
+      "id": "page.title",
+      "level": "warn",
+      "msg": "Title is 69 chars (keep under ~60): \"Run a coding agent’s repository checks on your own machines | Discomp\"",
+      "page": "/blog/delegate-checks-from-coding-agents/"
+    },
+    {
+      "id": "page.title",
+      "level": "warn",
+      "msg": "Title is 75 chars (keep under ~60): \"How Discomp runs coding-agent workloads in Apple silicon microVMs | Discomp\"",
+      "page": "/blog/how-coding-agent-workloads-run-on-apple-silicon/"
+    },
+    {
+      "id": "page.title",
+      "level": "warn",
+      "msg": "Title is 68 chars (keep under ~60): \"How to reduce cloud CI costs with hardware you already own | Discomp\"",
+      "page": "/blog/reduce-cloud-ci-costs-with-owned-hardware/"
+    },
+    {
+      "id": "page.title",
+      "level": "warn",
+      "msg": "Title is 67 chars (keep under ~60): \"Run Xcode builds and iOS Simulator tests on a Mac you own | Discomp\"",
+      "page": "/blog/xcode-and-ios-simulator-on-your-own-mac/"
+    },
+    {
+      "id": "site.links",
+      "level": "pass",
+      "msg": "21 internal links OK"
+    }
+  ]
+}

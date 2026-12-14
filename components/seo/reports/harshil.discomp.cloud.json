@@ -1,0 +1,88 @@
+{
+  "site": "https://harshil.discomp.cloud/",
+  "at": "2026-12-14T17:56:13Z",
+  "score": 76,
+  "counts": {
+    "pass": 3,
+    "info": 3,
+    "warn": 7,
+    "fail": 1
+  },
+  "pages": 1,
+  "checks": [
+    {
+      "id": "robots.exists",
+      "level": "pass",
+      "msg": "robots.txt found"
+    },
+    {
+      "id": "robots.sitemap",
+      "level": "warn",
+      "msg": "robots.txt has no Sitemap line"
+    },
+    {
+      "id": "robots.search-crawlers",
+      "level": "pass",
+      "msg": "All search and AI-answer crawlers may read the site"
+    },
+    {
+      "id": "robots.training-crawlers",
+      "level": "info",
+      "msg": "Training crawlers allowed"
+    },
+    {
+      "id": "robots.content-signal",
+      "level": "info",
+      "msg": "No Content-Signal line (search / ai-input / ai-train preferences unstated)"
+    },
+    {
+      "id": "sitemap.exists",
+      "level": "fail",
+      "msg": "https://harshil.discomp.cloud/sitemap.xml returned 404"
+    },
+    {
+      "id": "llms.exists",
+      "level": "warn",
+      "msg": "No /llms.txt"
+    },
+    {
+      "id": "page.canonical",
+      "level": "warn",
+      "msg": "No canonical link",
+      "page": "/"
+    },
+    {
+      "id": "page.og",
+      "level": "warn",
+      "msg": "Missing og:image, og:url",
+      "page": "/"
+    },
+    {
+      "id": "page.twitter",
+      "level": "info",
+      "msg": "No twitter:card",
+      "page": "/"
+    },
+    {
+      "id": "page.jsonld",
+      "level": "warn",
+      "msg": "No structured data (JSON-LD)",
+      "page": "/"
+    },
+    {
+      "id": "home.jsonld-types",
+      "level": "warn",
+      "msg": "Home is missing JSON-LD: Person, WebSite"
+    },
+    {
+      "id": "home.entity-sameas",
+      "level": "warn",
+      "msg": "No Person with sameAs links; AI tools cannot tie the name to its profiles"
+    },
+    {
+      "id": "site.links",
+      "level": "pass",
+      "msg": "12 internal links OK"
+    }
+  ]
+}
