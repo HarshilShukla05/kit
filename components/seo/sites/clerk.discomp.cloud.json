@@ -1,0 +1,39 @@
+{
+  "url": "https://clerk.discomp.cloud/",
+  "entity": {
+    "type": "Organization",
+    "name": "Clerk",
+    "alternateName": ["Clerk for Claude"],
+    "description": "Clerk is a connector for Claude that turns a public video link (Instagram reel, YouTube Short or video, X video, LinkedIn video, podcast episode) into its full transcript, so the AI can read the video.",
+    "logo": "/app/icon-512.png",
+    "image": "/og.png",
+    "founder": {
+      "name": "Harshil Shukla",
+      "url": "https://harshil.discomp.cloud/",
+      "jobTitle": "Founder",
+      "sameAs": [
+        "https://github.com/HarshilShukla05",
+        "https://www.linkedin.com/in/harshil-shukla-775a44229/"
+      ]
+    },
+    "sameAs": [],
+    "knowsAbout": ["video transcripts", "Instagram reel transcripts", "YouTube Shorts transcripts", "MCP connectors", "Claude"]
+  },
+  "software": {
+    "name": "Clerk",
+    "description": "A remote MCP connector for Claude that turns Instagram reel, YouTube Short, YouTube, X and LinkedIn video links into transcripts in about 15 seconds. 25 free transcripts a month.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": ["Web", "Claude (claude.ai, Claude Desktop, Claude mobile, Claude Code)"]
+  },
+  "source": {
+    "repo": "HarshilShukla05/clerk (private)",
+    "host": "Cloudflare Worker clerk (custom domain clerk.discomp.cloud); page in design/landing, served by cloud/src/site.ts",
+    "deploy": "cd cloud && npx wrangler deploy (from main)"
+  },
+  "expect": {
+    "jsonLdTypesOnHome": ["Organization", "WebSite", "SoftwareApplication", "FAQPage"],
+    "llmsTxt": true,
+    "noindexPaths": ["/app", "/account", "/admin", "/authorize", "/login", "/api/", "/mcp", "/oauth/", "/auth/"]
+  },
+  "maxPages": 20
+}

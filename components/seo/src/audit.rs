@@ -345,7 +345,8 @@ pub fn run(cfg: &SiteConfig, fetch: &dyn Fetch, opts: &Options) -> Report {
     for p in &to_check {
         let u = at(p);
         let mut s = fetch.get(&u, true).status;
-        if s == 405 {
+        // Some servers answer HEAD with 404, 405 or 501 for pages that exist: confirm with GET.
+        if matches!(s, 404 | 405 | 501) {
             s = get(&u).status;
         }
         if s == 0 || s >= 400 {
