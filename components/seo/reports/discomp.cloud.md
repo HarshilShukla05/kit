@@ -1,5 +1,5 @@
 ## https://discomp.cloud/ — score 76/100
-19 pages · 0 fail · 12 warn · 3 info · 2026-12-14T17:56:12Z
+19 pages · 0 fail · 12 warn · 3 info · 2026-12-15T22:00:59Z
 
 - **WARN** `home.jsonld-types`: Home is missing JSON-LD: Organization, FAQPage
 - **WARN** `home.entity-sameas`: No Organization with sameAs links; AI tools cannot tie the name to its profiles
