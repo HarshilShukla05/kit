@@ -1,11 +1,11 @@
 {
   "site": "https://discomp.cloud/",
-  "at": "2026-12-15T23:19:03Z",
-  "score": 76,
+  "at": "2026-12-16T13:42:08Z",
+  "score": 82,
   "counts": {
     "pass": 6,
     "info": 3,
-    "warn": 12,
+    "warn": 9,
     "fail": 0
   },
   "pages": 19,
@@ -93,12 +93,6 @@
     {
       "id": "page.title",
       "level": "warn",
-      "msg": "Title is 68 chars (keep under ~60): \"Run Android builds and emulator tests on your own hardware | Discomp\"",
-      "page": "/blog/android-builds-and-emulator-tests-on-your-own-hardware/"
-    },
-    {
-      "id": "page.title",
-      "level": "warn",
       "msg": "Title is 69 chars (keep under ~60): \"Run a coding agent’s repository checks on your own machines | Discomp\"",
       "page": "/blog/delegate-checks-from-coding-agents/"
     },
@@ -107,18 +101,6 @@
       "level": "warn",
       "msg": "Title is 75 chars (keep under ~60): \"How Discomp runs coding-agent workloads in Apple silicon microVMs | Discomp\"",
       "page": "/blog/how-coding-agent-workloads-run-on-apple-silicon/"
-    },
-    {
-      "id": "page.title",
-      "level": "warn",
-      "msg": "Title is 68 chars (keep under ~60): \"How to reduce cloud CI costs with hardware you already own | Discomp\"",
-      "page": "/blog/reduce-cloud-ci-costs-with-owned-hardware/"
-    },
-    {
-      "id": "page.title",
-      "level": "warn",
-      "msg": "Title is 67 chars (keep under ~60): \"Run Xcode builds and iOS Simulator tests on a Mac you own | Discomp\"",
-      "page": "/blog/xcode-and-ios-simulator-on-your-own-mac/"
     },
     {
       "id": "site.links",

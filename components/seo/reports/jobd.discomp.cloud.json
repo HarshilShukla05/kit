@@ -1,0 +1,123 @@
+{
+  "site": "https://jobd.discomp.cloud/",
+  "at": "2026-12-16T13:42:10Z",
+  "score": 72,
+  "counts": {
+    "pass": 4,
+    "info": 6,
+    "warn": 9,
+    "fail": 1
+  },
+  "pages": 3,
+  "checks": [
+    {
+      "id": "robots.exists",
+      "level": "pass",
+      "msg": "robots.txt found"
+    },
+    {
+      "id": "robots.sitemap",
+      "level": "pass",
+      "msg": "Sitemap: https://jobd.discomp.cloud/sitemap.xml"
+    },
+    {
+      "id": "robots.search-crawlers",
+      "level": "pass",
+      "msg": "All search and AI-answer crawlers may read the site"
+    },
+    {
+      "id": "robots.training-crawlers",
+      "level": "info",
+      "msg": "Training crawlers allowed"
+    },
+    {
+      "id": "robots.content-signal",
+      "level": "info",
+      "msg": "No Content-Signal line (search / ai-input / ai-train preferences unstated)"
+    },
+    {
+      "id": "sitemap.exists",
+      "level": "pass",
+      "msg": "Sitemap lists 3 URLs"
+    },
+    {
+      "id": "sitemap.lastmod",
+      "level": "info",
+      "msg": "No lastmod dates"
+    },
+    {
+      "id": "llms.exists",
+      "level": "warn",
+      "msg": "No /llms.txt"
+    },
+    {
+      "id": "page.og",
+      "level": "warn",
+      "msg": "Missing og:image",
+      "page": "/"
+    },
+    {
+      "id": "page.twitter",
+      "level": "info",
+      "msg": "No twitter:card",
+      "page": "/"
+    },
+    {
+      "id": "page.h1",
+      "level": "warn",
+      "msg": "Found 10 <h1>",
+      "page": "/"
+    },
+    {
+      "id": "home.jsonld-types",
+      "level": "warn",
+      "msg": "Home is missing JSON-LD: SoftwareApplication"
+    },
+    {
+      "id": "home.entity-sameas",
+      "level": "warn",
+      "msg": "No Organization with sameAs links; AI tools cannot tie the name to its profiles"
+    },
+    {
+      "id": "page.og",
+      "level": "warn",
+      "msg": "Missing og:title, og:description, og:image, og:url",
+      "page": "/guides/company-career-page-alerts"
+    },
+    {
+      "id": "page.twitter",
+      "level": "info",
+      "msg": "No twitter:card",
+      "page": "/guides/company-career-page-alerts"
+    },
+    {
+      "id": "page.jsonld",
+      "level": "warn",
+      "msg": "No structured data (JSON-LD)",
+      "page": "/guides/company-career-page-alerts"
+    },
+    {
+      "id": "page.og",
+      "level": "warn",
+      "msg": "Missing og:title, og:description, og:image, og:url",
+      "page": "/pricing"
+    },
+    {
+      "id": "page.twitter",
+      "level": "info",
+      "msg": "No twitter:card",
+      "page": "/pricing"
+    },
+    {
+      "id": "page.jsonld",
+      "level": "warn",
+      "msg": "No structured data (JSON-LD)",
+      "page": "/pricing"
+    },
+    {
+      "id": "site.links",
+      "level": "fail",
+      "msg": "Broken internal links: /api/export (401)"
+    }
+  ]
+}

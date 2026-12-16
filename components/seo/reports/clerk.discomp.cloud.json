@@ -1,14 +1,14 @@
 {
   "site": "https://clerk.discomp.cloud/",
-  "at": "2026-12-15T23:19:01Z",
-  "score": 80,
+  "at": "2026-12-16T13:42:06Z",
+  "score": 98,
   "counts": {
-    "pass": 3,
+    "pass": 9,
     "info": 2,
-    "warn": 5,
-    "fail": 1
+    "warn": 1,
+    "fail": 0
   },
-  "pages": 1,
+  "pages": 7,
   "checks": [
     {
       "id": "robots.exists",
@@ -17,8 +17,8 @@
     },
     {
       "id": "robots.sitemap",
-      "level": "warn",
-      "msg": "robots.txt has no Sitemap line"
+      "level": "pass",
+      "msg": "Sitemap: https://clerk.discomp.cloud/sitemap.xml"
     },
     {
       "id": "robots.search-crawlers",
@@ -32,29 +32,28 @@
     },
     {
       "id": "robots.content-signal",
-      "level": "info",
-      "msg": "No Content-Signal line (search / ai-input / ai-train preferences unstated)"
+      "level": "pass",
+      "msg": "Content-Signal: search=yes, ai-input=yes"
     },
     {
       "id": "sitemap.exists",
-      "level": "fail",
-      "msg": "https://clerk.discomp.cloud/sitemap.xml returned 404"
+      "level": "pass",
+      "msg": "Sitemap lists 7 URLs"
+    },
+    {
+      "id": "sitemap.lastmod",
+      "level": "pass",
+      "msg": "1 URLs carry lastmod"
     },
     {
       "id": "llms.exists",
-      "level": "warn",
-      "msg": "No /llms.txt"
-    },
-    {
-      "id": "page.jsonld",
-      "level": "warn",
-      "msg": "No structured data (JSON-LD)",
-      "page": "/"
+      "level": "pass",
+      "msg": "llms.txt found"
     },
     {
       "id": "home.jsonld-types",
-      "level": "warn",
-      "msg": "Home is missing JSON-LD: Organization, WebSite, SoftwareApplication, FAQPage"
+      "level": "pass",
+      "msg": "Home has Organization, WebSite, SoftwareApplication, FAQPage"
     },
     {
       "id": "home.entity-sameas",
@@ -64,7 +63,12 @@
     {
       "id": "site.links",
       "level": "pass",
-      "msg": "6 internal links OK"
+      "msg": "13 internal links OK"
+    },
+    {
+      "id": "sitemap.coverage",
+      "level": "info",
+      "msg": "Linked but not in sitemap: /developers, /developers/api, /status"
     }
   ]
 }
