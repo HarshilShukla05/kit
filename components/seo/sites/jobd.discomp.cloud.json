@@ -1,0 +1,21 @@
+{
+  "url": "https://jobd.discomp.cloud/",
+  "entity": {
+    "type": "Organization",
+    "name": "Jobd",
+    "description": "Jobd sends personalized job alerts from supported company career pages.",
+    "logo": "/assets/jobd-512.png"
+  },
+  "software": {
+    "name": "jobd",
+    "description": "Get notified when a supported employer posts a role that matches your skills and location.",
+    "applicationCategory": "LifestyleApplication",
+    "operatingSystem": ["Web"]
+  },
+  "expect": {
+    "jsonLdTypesOnHome": ["WebSite", "SoftwareApplication"],
+    "llmsTxt": true,
+    "noindexPaths": ["/api/", "/auth/", "/dev/", "/healthz"]
+  },
+  "maxPages": 15
+}
