@@ -1,12 +1,12 @@
 {
   "site": "https://discomp.cloud/",
-  "at": "2026-12-16T13:42:08Z",
-  "score": 82,
+  "at": "2026-12-17T08:46:34Z",
+  "score": 74,
   "counts": {
     "pass": 6,
-    "info": 3,
-    "warn": 9,
-    "fail": 0
+    "info": 4,
+    "warn": 8,
+    "fail": 1
   },
   "pages": 19,
   "checks": [
@@ -67,9 +67,9 @@
       "page": "/privacy/"
     },
     {
-      "id": "page.jsonld",
-      "level": "warn",
-      "msg": "No structured data (JSON-LD)",
+      "id": "page.status",
+      "level": "fail",
+      "msg": "Returned 302",
       "page": "/join/"
     },
     {
@@ -105,7 +105,12 @@
     {
       "id": "site.links",
       "level": "pass",
-      "msg": "21 internal links OK"
+      "msg": "24 internal links OK"
+    },
+    {
+      "id": "sitemap.coverage",
+      "level": "info",
+      "msg": "Linked but not in sitemap: /console/, /console/add/, /console/keys/, /console/machines/"
     }
   ]
 }

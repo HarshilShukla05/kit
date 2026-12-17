@@ -1,10 +1,10 @@
-## https://discomp.cloud/ — score 82/100
-19 pages · 0 fail · 9 warn · 3 info · 2026-12-16T13:42:08Z
+## https://discomp.cloud/ — score 74/100
+19 pages · 1 fail · 8 warn · 4 info · 2026-12-17T08:46:34Z
 
+- **FAIL** `page.status` /join/: Returned 302
 - **WARN** `home.jsonld-types`: Home is missing JSON-LD: Organization, FAQPage
 - **WARN** `home.entity-sameas`: No Organization with sameAs links; AI tools cannot tie the name to its profiles
 - **WARN** `page.jsonld` /privacy/: No structured data (JSON-LD)
-- **WARN** `page.jsonld` /join/: No structured data (JSON-LD)
 - **WARN** `page.jsonld` /use-cases/coding-agent-workloads/: No structured data (JSON-LD)
 - **WARN** `page.jsonld` /shared-compute/: No structured data (JSON-LD)
 - **WARN** `page.jsonld` /blog/: No structured data (JSON-LD)
@@ -13,3 +13,4 @@
 - **info** `robots.training-crawlers`: Training crawlers allowed
 - **info** `robots.content-signal`: No Content-Signal line (search / ai-input / ai-train preferences unstated)
 - **info** `sitemap.lastmod`: No lastmod dates
+- **info** `sitemap.coverage`: Linked but not in sitemap: /console/, /console/add/, /console/keys/, /console/machines/

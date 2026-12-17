@@ -1,5 +1,5 @@
 ## https://clerk.discomp.cloud/ — score 98/100
-7 pages · 0 fail · 1 warn · 2 info · 2026-12-16T13:42:06Z
+7 pages · 0 fail · 1 warn · 2 info · 2026-12-17T08:46:32Z
 
 - **WARN** `home.entity-sameas`: No Organization with sameAs links; AI tools cannot tie the name to its profiles
 - **info** `robots.training-crawlers`: Training crawlers allowed
