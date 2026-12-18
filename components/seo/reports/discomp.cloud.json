@@ -1,12 +1,12 @@
 {
   "site": "https://discomp.cloud/",
-  "at": "2026-12-17T08:46:34Z",
-  "score": 74,
+  "at": "2026-12-18T08:40:50Z",
+  "score": 96,
   "counts": {
     "pass": 6,
     "info": 4,
-    "warn": 8,
-    "fail": 1
+    "warn": 2,
+    "fail": 0
   },
   "pages": 19,
   "checks": [
@@ -61,56 +61,14 @@
       "msg": "No Organization with sameAs links; AI tools cannot tie the name to its profiles"
     },
     {
-      "id": "page.jsonld",
-      "level": "warn",
-      "msg": "No structured data (JSON-LD)",
-      "page": "/privacy/"
-    },
-    {
-      "id": "page.status",
-      "level": "fail",
-      "msg": "Returned 302",
-      "page": "/join/"
-    },
-    {
-      "id": "page.jsonld",
-      "level": "warn",
-      "msg": "No structured data (JSON-LD)",
-      "page": "/use-cases/coding-agent-workloads/"
-    },
-    {
-      "id": "page.jsonld",
-      "level": "warn",
-      "msg": "No structured data (JSON-LD)",
-      "page": "/shared-compute/"
-    },
-    {
-      "id": "page.jsonld",
-      "level": "warn",
-      "msg": "No structured data (JSON-LD)",
-      "page": "/blog/"
-    },
-    {
-      "id": "page.title",
-      "level": "warn",
-      "msg": "Title is 69 chars (keep under ~60): \"Run a coding agent’s repository checks on your own machines | Discomp\"",
-      "page": "/blog/delegate-checks-from-coding-agents/"
-    },
-    {
-      "id": "page.title",
-      "level": "warn",
-      "msg": "Title is 75 chars (keep under ~60): \"How Discomp runs coding-agent workloads in Apple silicon microVMs | Discomp\"",
-      "page": "/blog/how-coding-agent-workloads-run-on-apple-silicon/"
-    },
-    {
       "id": "site.links",
       "level": "pass",
-      "msg": "24 internal links OK"
+      "msg": "25 internal links OK"
     },
     {
       "id": "sitemap.coverage",
       "level": "info",
-      "msg": "Linked but not in sitemap: /console/, /console/add/, /console/keys/, /console/machines/"
+      "msg": "Linked but not in sitemap: /console/, /console/add/, /console/keys/, /console/machines/, /join/"
     }
   ]
 }
