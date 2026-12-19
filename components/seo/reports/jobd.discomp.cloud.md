@@ -1,5 +1,5 @@
 ## https://jobd.discomp.cloud/ — score 72/100
-3 pages · 1 fail · 9 warn · 6 info · 2026-12-18T08:40:51Z
+3 pages · 1 fail · 9 warn · 6 info · 2026-12-19T08:26:21Z
 
 - **FAIL** `site.links`: Broken internal links: /api/export (401)
 - **WARN** `llms.exists`: No /llms.txt
