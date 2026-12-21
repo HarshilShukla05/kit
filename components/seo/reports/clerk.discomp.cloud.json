@@ -1,6 +1,6 @@
 {
   "site": "https://clerk.discomp.cloud/",
-  "at": "2026-12-20T08:40:04Z",
+  "at": "2026-12-21T09:30:11Z",
   "score": 98,
   "counts": {
     "pass": 9,
@@ -43,7 +43,7 @@
     {
       "id": "sitemap.lastmod",
       "level": "pass",
-      "msg": "1 URLs carry lastmod"
+      "msg": "2 URLs carry lastmod"
     },
     {
       "id": "llms.exists",
@@ -63,12 +63,12 @@
     {
       "id": "site.links",
       "level": "pass",
-      "msg": "13 internal links OK"
+      "msg": "14 internal links OK"
     },
     {
       "id": "sitemap.coverage",
       "level": "info",
-      "msg": "Linked but not in sitemap: /developers, /developers/api, /status"
+      "msg": "Linked but not in sitemap: /developers, /developers/api, /own, /status"
     }
   ]
 }
