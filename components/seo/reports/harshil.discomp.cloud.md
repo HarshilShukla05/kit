@@ -1,5 +1,5 @@
 ## https://harshil.discomp.cloud/ — score 76/100
-1 pages · 1 fail · 7 warn · 3 info · 2026-12-24T09:13:01Z
+1 pages · 1 fail · 7 warn · 3 info · 2026-12-25T09:24:34Z
 
 - **FAIL** `sitemap.exists`: https://harshil.discomp.cloud/sitemap.xml returned 404
 - **WARN** `robots.sitemap`: robots.txt has no Sitemap line

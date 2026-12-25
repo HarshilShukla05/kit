@@ -1,6 +1,6 @@
 {
   "site": "https://clerk.discomp.cloud/",
-  "at": "2026-12-24T09:12:59Z",
+  "at": "2026-12-25T09:24:33Z",
   "score": 98,
   "counts": {
     "pass": 9,
@@ -43,7 +43,7 @@
     {
       "id": "sitemap.lastmod",
       "level": "pass",
-      "msg": "2 URLs carry lastmod"
+      "msg": "5 URLs carry lastmod"
     },
     {
       "id": "llms.exists",
