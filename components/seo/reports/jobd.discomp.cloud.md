@@ -1,5 +1,5 @@
 ## https://jobd.discomp.cloud/ — score 68/100
-1 pages · 3 fail · 1 warn · 0 info · 2027-01-01T10:05:25Z
+1 pages · 3 fail · 1 warn · 0 info · 2027-01-02T09:30:45Z
 
 - **FAIL** `robots.exists`: robots.txt returned 530
 - **FAIL** `sitemap.exists`: https://jobd.discomp.cloud/sitemap.xml returned 530
